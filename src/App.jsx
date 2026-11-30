@@ -1439,7 +1439,7 @@ function App({ user }) {
         ? "A little space for everything worth keeping."
 
 
-        : "Everything you have saved, all in one place.";
+        : "Everything you saved its safe, all in one place.";
 
 
   const navigate = (nextPage, nextCategory = "All") => {
