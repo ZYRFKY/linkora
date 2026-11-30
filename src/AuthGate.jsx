@@ -266,7 +266,7 @@ if (session) {
 
       <footer className="px-6 py-5 text-center border-t border-[#EAEAE3]">
         <p className="text-[10px] text-[#A0A196]">
-          LINKORA © 2026 · MADE FOR THE CURIOUS
+          LINKORA © 2026 · Made With Heart From Zya RZ.
         </p>
       </footer>
     </main>
